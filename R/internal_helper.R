@@ -10,7 +10,7 @@
     cat("")
     for (char in strsplit(line, NULL)[[1]]) {
       cat(char)
-      Sys.sleep(delay)  # Adjust the delay for typing speed
+      Sys.sleep(delay) # Adjust the delay for typing speed
     }
     cat("\n")
   }
